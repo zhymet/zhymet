@@ -31,34 +31,36 @@ Developer skills icons.
       <table>
         <tr>
           <td valign="top">
-            <a href="https://github.com/ayxg">
-              <img src="https://github.com/ayxg.png" alt="Profile" width="100" height="100">
-            </a>
-          </td>
-          <td valign="top">
             <div align="center">
-              <h3><a href="https://github.com/ayxg">Anton Ya's Source</a></h3>
-              <p>Current active and maintained projects.</p>
+              <h3><a href="https://github.com/ayxg">goto projects</a></h3>
+              <p>Currently active and maintained projects:</p>
             </div>
           </td>
         </tr>
       </table>
     </td>
   </tr>
-
+  <tr>
+    <td align="center" width="600">
+      <a href="https://github.com/ayxg">ssgc</a> : C& programming language compiler & toolset<br>
+      <a href="https://github.com/ayxg">ssgmono</a> : CMake find_package based subproject packaging module<br>
+      <a href="https://github.com/ayxg">gmash</a> : Git-subtree based monorepo management toolbox<br>
+      <a href="https://github.com/ayxg">minitest</a> : C++ unit testing library w\ CTest & MSVS test explorer support
+    </td>
+  </tr>
   <tr>
     <td align="center" valign="middle" width="600">
       <table>
         <tr>
-          <td valign="top">
+          <!-- <td valign="top">
             <a href="https://github.com/ayzg">
               <img src="https://github.com/ayzg.png" alt="Profile" width="100" height="100">
             </a>
-          </td>
+          </td> -->
           <td valign="top">
             <div align="center">
-              <h3><a href="https://github.com/ayzg">Anton Ya's Z-Source</a></h3>
-              <p>Study notes, experiments, and reference material.</p>
+              <h3><a href="https://github.com/ayzg">goto archive</a></h3>
+              <p>Study notes, experiments, reference material and archived projects.</p>
             </div>
           </td>
         </tr>
@@ -66,44 +68,42 @@ Developer skills icons.
     </td>
   </tr>
 </table>
-
 </div>
 
-- My areas of interest are:
-  - Compilers, automata theory and programming language design.
-  - Digital signal processing related to audio and virtual instruments(VSTs).
-  - Desktop application architechture and video game engines.
-  - Military embedded systems in aerospace and defense.
+<!-------------------------------------------------------------------------
+Github contirbution streak
+https://github.com/DenverCoder1/github-readme-streak-stats
+--------------------------------------------------------------------------->
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=zhymet&theme=transparent&hide_border=true" alt="GitHub Streak"/>
+</p>
 
-- I’m currently learning:
-  - Bash scripting and Unix command line interfaces.
-  - Git subtrees & monorepo version control.
-  - Slowly switching to vim as my main code editor.   
+#### Hello World! I like to code sometimes.
+
+#### My areas of interest are:
+  - Compilers, parsers and programming language design.
+  - DevOps, build systems and developer productivity tools.
+  - Systems and graphics programming with C++.
+  - Digital signal processing, audio programming and virtual instruments (VSTs).
+  - Full-stack development of web and mobile applications.
+  - Embedded systems and firmware for aerospace and military applications.
 
 <!-------------------------------------------------------------------------
 Github readme stats.
 @ref https://github.com/anuraghazra/github-readme-stats
-
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=zhymet&show_icons=true&theme=transparent&include_all_commits=true&number_format=long&show=prs_merged,prs_merged_percentage&rank_icon=github&hide_title=true&hide_rank=true"
 </p>
 --------------------------------------------------------------------------->
 
-<!-------------------------------------------------------------------------
-Github contirbution streak
-https://github.com/DenverCoder1/github-readme-streak-stats
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=zhymet&theme=transparent&hide_border=true" alt="GitHub Streak"/>
-</p>
---------------------------------------------------------------------------->
 
 <!-------------------------------------------------------------------------
 Github activity graph.
 https://github.com/Ashutosh00710/github-readme-activity-graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zhymet&theme=github&area=true&days=40" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=zhymet&theme=github-compact&area=true&days=40" alt="Activity Graph"/>
 </p>
 --------------------------------------------------------------------------->
 
