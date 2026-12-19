@@ -34,18 +34,14 @@ Developer skills icons.
             <div align="center">
               <h3><a href="https://github.com/ayxg">goto projects</a></h3>
               <p>Currently active and maintained projects:</p>
+                    <a href="https://github.com/ayxg/ssgc">ssgc</a> : C& programming language compiler<br>
+      <a href="https://github.com/ayxg/ssgmono">ssgmono</a> : CMake subproject packaging module<br>
+      <a href="https://github.com/ayxg/gmash">gmash</a> : Git-subtree monorepo management toolbox<br>
+      <a href="https://github.com/ayxg/minitest">minitest</a> : Minimal C++ unit testing framework
             </div>
           </td>
         </tr>
       </table>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="600">
-      <a href="https://github.com/ayxg">ssgc</a> : C& programming language compiler & toolset<br>
-      <a href="https://github.com/ayxg">ssgmono</a> : CMake find_package based subproject packaging module<br>
-      <a href="https://github.com/ayxg">gmash</a> : Git-subtree based monorepo management toolbox<br>
-      <a href="https://github.com/ayxg">minitest</a> : C++ unit testing library w\ CTest & MSVS test explorer support
     </td>
   </tr>
   <tr>
@@ -60,6 +56,7 @@ Developer skills icons.
           <td valign="top">
             <div align="center">
               <h3><a href="https://github.com/ayzg">goto archive</a></h3>
+              <h4><a href="https://gist.github.com/zhymet">goto gists</a> || <a href="https://github.com/ayzg/gists">goto gists-monorepo</a></h3>
               <p>Study notes, experiments, reference material and archived projects.</p>
             </div>
           </td>
